@@ -1,0 +1,6 @@
+{
+  "extName": { "message": "AI Citation Cleaner" },
+  "extDesc": { "message": "Right-click to copy selected text while removing AI citation tags (retains formatting)." },
+  "menuTitle": { "message": "✨ Clean AI Tags & Copy (Keep Format)" },
+  "toastSuccess": { "message": "✨ Perfect! Format kept, tags cleaned!" }
+}

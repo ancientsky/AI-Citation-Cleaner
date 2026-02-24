@@ -1,0 +1,6 @@
+{
+  "extName": { "message": "AI Citation Cleaner (純淨複製)" },
+  "extDesc": { "message": "反白文字後按右鍵，一鍵清除 AI 回覆中煩人的引用標籤（保留排版格式）。" },
+  "menuTitle": { "message": "✨ 洗淨 AI 標籤並複製 (保留排版)" },
+  "toastSuccess": { "message": "✨ 完美！排版已保留，標籤已洗淨！" }
+}
