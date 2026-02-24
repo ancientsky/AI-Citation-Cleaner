@@ -1,6 +1,6 @@
 # Privacy Policy for AI Citation Cleaner
 
-**Effective Date:** 2024-05-01 (你可以改成今天的日期)
+**Effective Date:** 2026-02-24
 
 ## 1. Information We Do Not Collect
 **AI Citation Cleaner** is built with strict privacy in mind. We explicitly declare that this extension:
